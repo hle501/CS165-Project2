@@ -1,0 +1,41 @@
+Bin Packing algorithms: next_fit, first_fit, first_fit_decreasing, best_fit, best_fit_d
+Size: 2,        done in 1.037s
+Size: 4,        done in 0.421s
+Size: 8,        done in 0.449s
+Size: 16,       done in 0.580s
+Size: 32,       done in 0.587s
+Size: 64,       done in 0.171s
+Size: 128,      done in 0.167s
+Size: 256,      done in 0.303s
+Size: 512,      done in 0.460s
+Size: 1024,     done in 1.355s
+Size: 2048,     done in 0.934s
+Size: 4096,     done in 2.584s
+Size: 8192,     done in 4.928s
+Size: 16384,    done in 9.941s
+Size: 32768,    done in 19.545s
+Size: 65536,    done in 20.061s
+Size: 131072,   done in 44.249s
+Size: 262144,   done in 104.875s
+Size: 524288,   done in 288.642s
+Size: 1048576,  done in 1068.866s
+
+Next Fit:
+ 
+0.9629 x - 1.967
+
+First Fit:
+ 
+0.6653 x - 1.991
+
+First Fit Decreasing:
+ 
+0.137 x - 0.9069
+
+Best Fit:
+ 
+0.6542 x - 2.063
+
+Best Fit Decreasing:
+ 
+0.137 x - 0.9069
